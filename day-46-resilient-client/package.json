@@ -1,0 +1,5 @@
+{
+  "name": "resilient-client",
+  "type": "module",
+  "scripts": {"test": "node --test"}
+}
