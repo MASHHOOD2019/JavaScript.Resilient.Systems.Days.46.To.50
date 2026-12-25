@@ -39,3 +39,18 @@ Run it:
 cd day-46-resilient-client
 node --test
 ```
+
+## Day 47: Circuit Breaker with Half-Open Probe
+
+[`day-47-circuit-breaker/`](day-47-circuit-breaker/) - protects a downstream
+dependency from cascading failure. Closed, open (reject fast with
+`retryAfterMs`, downstream untouched) and half-open states; half-open admits
+exactly one probe while concurrent callers are still rejected. Injectable
+clock, zero dependencies, `node:test` suite.
+
+![Day 47 actual test output](docs/screenshots/day-47-output.svg)
+
+```bash
+cd day-47-circuit-breaker
+node --test circuit-breaker.test.mjs
+```
