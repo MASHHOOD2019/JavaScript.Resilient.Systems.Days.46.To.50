@@ -54,3 +54,21 @@ clock, zero dependencies, `node:test` suite.
 cd day-47-circuit-breaker
 node --test circuit-breaker.test.mjs
 ```
+
+## Day 49: Telemetry Downsampler (LTTB)
+
+[`day-49-telemetry-downsampler/`](day-49-telemetry-downsampler/) - the chart
+layer of an industry dashboard. A sensor produces 86,400 points a day; naive
+every-Nth sampling deletes exactly the pressure spike the engineer opened the
+chart to see. Largest-Triangle-Three-Buckets keeps the points that preserve
+the visual shape, peaks included, in O(n) time. Sensor outages split the
+series into segments instead of drawing a fake straight line across missing
+hours, and each segment gets a share of the point budget. Zero dependencies,
+`node:test` suite, 6 of 6 passing.
+
+![Day 49 actual test output](docs/screenshots/day-49-output.svg)
+
+```bash
+cd day-49-telemetry-downsampler
+node --test downsample.test.mjs
+```

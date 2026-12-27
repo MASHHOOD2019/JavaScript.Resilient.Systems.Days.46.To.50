@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="310" viewBox="0 0 980 310"><rect width="980" height="310" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 49 actual test output - JavaScript.Resilient.Systems.Days.46.To.50</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">✔ returns exactly threshold points, keeping first and last (16.516344ms)</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">✔ preserves a narrow spike that every-Nth sampling would delete (3.875924ms)</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">✔ x stays strictly increasing (1.497166ms)</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">✔ small inputs pass through untouched (1.562013ms)</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">✔ gaps split the series instead of bridging an outage (0.841973ms)</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">✔ validation rejects bad input (0.828463ms)</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">ℹ tests 6</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">ℹ suites 0</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">ℹ pass 6</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">ℹ fail 0</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">ℹ cancelled 0</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">ℹ skipped 0</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">ℹ todo 0</text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">ℹ duration_ms 169.610865</text></svg>
